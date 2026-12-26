@@ -1,0 +1,13 @@
+{
+  "name": "shuai-blog",
+  "version": "1.0.0",
+  "private": false,
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
